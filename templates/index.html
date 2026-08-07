@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegetable RAG Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🥕 Vegetable RAG Assistant</h1>
+
+    <p class="subtitle">
+        Ask anything about growing vegetables in Florida.
+    </p>
+
+    <textarea
+        id="question"
+        placeholder="Example: When should I plant tomatoes in Florida?"
+    ></textarea>
+
+    <button onclick="askQuestion()">
+        Ask
+    </button>
+
+    <div id="loading" style="display:none;">
+        Thinking...
+    </div>
+
+    <div id="answer-container">
+
+        <h2>Answer</h2>
+
+        <div id="answer">
+            Your answer will appear here.
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
